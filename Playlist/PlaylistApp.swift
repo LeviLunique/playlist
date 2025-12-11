@@ -1,10 +1,3 @@
-//
-//  PlaylistApp.swift
-//  Playlist
-//
-//  Created by Levi Lunique on 10/12/25.
-//
-
 import SwiftUI
 
 @main
